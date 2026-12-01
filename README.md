@@ -6,7 +6,7 @@ Aplicación para Android: consulta el menú, arma tu pedido y prepáralo para en
 
 **[Descargar Delicias Y&M para Android](https://github.com/alurdaneta1/Delicias-YM-Gourmet/releases/latest/download/Delicias-YM.apk)**
 
-Versión publicada: **2.1**. Requiere Android 7 o posterior. Este archivo APK es para Android.
+Versión publicada: **2.2**. Requiere Android 7 o posterior. Este archivo APK es para Android.
 
 ## Cómo instalar
 
@@ -19,11 +19,11 @@ Si ya tienes una versión anterior, instala la nueva APK sobre ella, sin desinst
 
 ## Catálogo automático desde la versión 2.0
 
-Los precios, fotos, nombres, descripciones, categorías, productos nuevos y disponibilidad se actualizan cuando el local publica cambios en el catálogo. La app comprueba novedades al abrirse, al volver a ella, al tocar botones y cada minuto mientras está visible. Si detecta cambios reales, muestra **Requiere actualización**, los aplica automáticamente y el aviso desaparece. Las comprobaciones sin cambios son silenciosas. No hay botón manual de actualización.
+Los precios, fotos, nombres, descripciones, categorías, productos nuevos y disponibilidad se actualizan cuando el local publica cambios en el catálogo. La app comprueba novedades al abrirse, al volver a ella, al tocar botones y cada 10 segundos mientras está visible. Si detecta cambios reales, muestra **Requiere actualización**, los aplica automáticamente y el aviso desaparece. Las comprobaciones sin cambios son silenciosas. No hay botón manual de actualización.
 
 Necesitas Internet para recibir cambios. Sin conexión puedes consultar el último menú guardado; las fotos nuevas pueden requerir conexión. Antes de abrir el pedido en WhatsApp, la app comprueba los precios actuales. Si cambió algún producto elegido o su precio, muestra un aviso para revisar el pedido. Si no puede comprobar el catálogo, conserva el carrito y pide recuperar la conexión.
 
-**Si tienes la versión 2.0 o anterior, instala la 2.1 una sola vez desde el mismo QR para incorporar este aviso y eliminar el botón manual.** Después no necesitas descargar otra APK por cada cambio del menú. Las futuras modificaciones de diseño o funciones de la aplicación sí requieren instalar una versión nueva.
+**Si tienes la versión 2.1 o anterior, instala la 2.2 una sola vez desde el mismo QR para recibir la comprobación cada 10 segundos.** Después no necesitas descargar otra APK por cada cambio del menú. Las futuras modificaciones de diseño o funciones de la aplicación sí requieren instalar una versión nueva.
 
 ## Qué incluye
 
