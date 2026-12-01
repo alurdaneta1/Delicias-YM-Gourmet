@@ -6,7 +6,7 @@ Aplicación para Android: consulta el menú, arma tu pedido y prepáralo para en
 
 **[Descargar Delicias Y&M para Android](https://github.com/alurdaneta1/Delicias-YM-Gourmet/releases/latest/download/Delicias-YM.apk)**
 
-Versión publicada: **1.7**. Requiere Android 7 o posterior. Este archivo APK es para Android.
+Versión publicada: **1.8**. Requiere Android 7 o posterior. Este archivo APK es para Android.
 
 ## Cómo instalar
 
@@ -17,9 +17,9 @@ Versión publicada: **1.7**. Requiere Android 7 o posterior. Este archivo APK es
 
 Al tocar **Enviar pedido por WhatsApp**, el mensaje se abre en WhatsApp para que confirmes su envío. La aplicación vuelve al inicio con el carrito vacío.
 
-## Novedades de la versión 1.7
+## Novedades de la versión 1.8
 
-- Identidad naranja y negra y fotos de todas las categorías del menú.
+- Identidad naranja y negra e imagen propia para cada uno de los 14 productos, incluidas las variantes de perros, picada mixta y hamburguesa con lomito.
 - WhatsApp de pedidos: **+58 424 663 6763**.
 - Arepa rellena **USD 2.50**, picadas **USD 5.00** y patacones **USD 5.00**.
 
